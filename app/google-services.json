@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "799864861298",
+    "firebase_url": "https://app-compra-y-venta-65938-default-rtdb.firebaseio.com",
+    "project_id": "app-compra-y-venta-65938",
+    "storage_bucket": "app-compra-y-venta-65938.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799864861298:android:333718a8e376dab5dc08eb",
+        "android_client_info": {
+          "package_name": "com.example.appcomprayventa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "799864861298-9gg9tdf7bnf3m4p02878rqeov2p1pnpl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.appcomprayventa",
+            "certificate_hash": "494787e46c8ee2a8733b35a38268c80ef691ed96"
+          }
+        },
+        {
+          "client_id": "799864861298-rd387489gb173o1avhnv6vpr5q8j5eev.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo9UQBBy3djwxtiX5YxQkCYRma2cq5EDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "799864861298-rd387489gb173o1avhnv6vpr5q8j5eev.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

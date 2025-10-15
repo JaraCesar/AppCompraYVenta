@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Fragmentos.FragmentCuenta"
+    >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        >
+
+            <TextView
+                android:id="@+id/Txt_perfil"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/Txt_perfil"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="15dp"
+
+                >
+
+            </TextView>
+            <ImageView
+                android:id="@+id/Tv_Perfil"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/img_perfil"
+                android:scaleType="centerCrop"
+                android:layout_marginTop="18dp"
+                android:layout_below="@id/Txt_perfil"
+                >
+            </ImageView>
+            <TextView
+                android:id="@+id/Txt_informacion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Txt_informacion"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+            android:layout_below="@id/Tv_Perfil"
+
+                >
+
+            </TextView>
+
+            <TextView
+                android:id="@+id/Txt_nombres"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Txt_nombres"
+                android:textSize="20sp"
+                android:layout_marginTop="10dp"
+            android:layout_below="@id/Txt_informacion"
+                >
+
+            </TextView>
+            <TextView
+                android:id="@+id/Tv_nombres"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/Tv_nombres"
+                android:textSize="20sp"
+                android:layout_marginTop="15dp"
+                android:layout_alignParentEnd="true"
+                android:layout_below="@id/Txt_informacion"
+
+                >
+
+            </TextView>
+
+        <TextView
+            android:id="@+id/Txt_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Txt_email"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"
+            android:layout_below="@id/Txt_nombres"
+            >
+        </TextView>
+        <TextView
+            android:id="@+id/Tv_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Tv_email"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/Txt_nombres"
+
+            >
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/Txt_nacimiento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Txt_nacimiento"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"
+            android:layout_below="@id/Txt_email"
+            >
+
+        </TextView>
+        <TextView
+            android:id="@+id/Tv_nacimiento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Tv_nacimiento"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/Txt_email"
+
+            >
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/Txt_miembro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Txt_miembro"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"
+            android:layout_below="@id/Txt_nacimiento"
+            >
+
+        </TextView>
+        <TextView
+            android:id="@+id/Tv_miembro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Tv_miembro"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/Txt_nacimiento"
+            >
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/Txt_telefono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Txt_telefono"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"
+            android:layout_below="@id/Txt_miembro"
+            >
+
+        </TextView>
+        <TextView
+            android:id="@+id/Tv_telefono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Tv_telefono"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/Txt_miembro"
+
+            >
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/Txt_estado_cuenta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Txt_estado_cuenta"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"
+            android:layout_below="@id/Txt_telefono"
+            >
+
+        </TextView>
+        <TextView
+            android:id="@+id/Tv_estado_cuenta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Tv_estado_cuenta"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/Txt_telefono"
+
+            >
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/Txt_opciones"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Txt_opciones"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp"
+            android:layout_below="@id/Txt_estado_cuenta"
+            android:textStyle="bold"
+
+            >
+
+        </TextView>
+            <!--Boton editar perfil-->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/Btn_editar_perfil"
+                android:layout_centerInParent="true"
+                android:layout_height="@dimen/m_button_height"
+                android:layout_width="@dimen/m_button_cerrar_editar"
+                android:textAllCaps="true"
+                android:text="@string/Btn_editar_perfil"
+                android:layout_below="@id/Txt_opciones"
+                app:icon="@drawable/ic_editar"
+                >
+            </com.google.android.material.button.MaterialButton>
+
+        <!--Boton cerrar sesion-->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/Btn_cerrar_sesion"
+                android:layout_below="@id/Btn_editar_perfil"
+                android:layout_centerInParent="true"
+                android:layout_height="@dimen/m_button_height"
+                android:layout_width="@dimen/m_button_cerrar_editar"
+                android:textAllCaps="true"
+                android:text="@string/Btn_cerrar_sesion"
+                app:icon="@drawable/ic_salir"
+                >
+            </com.google.android.material.button.MaterialButton>
+
+
+    </RelativeLayout>
+
+
+
+
+</ScrollView>
